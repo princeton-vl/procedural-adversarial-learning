@@ -1,0 +1,36 @@
+{
+ "capsule_version": 1,
+ "what_this_is": "The permanently chosen outfit. Every compiled garment lives in artifact/*.npz; this file says which two the runtime should draw. It exists so the choice is data rather than a hardcoded name.",
+ "selected": {
+  "top": "toigo_fisherman_sweater",
+  "bottom": "toigo_wool_pants"
+ },
+ "why_this_top": "Coverage at the corners of the identity box: the crude t-shirt leaves more of the torso/pelvis region uncovered on the heavy bodies, including bare chest, than the fisherman sweater does.",
+ "render_order": "body first, then bottom, then top. Both garments are opaque and their surfaces never touch, so the depth test decides and the order is only a convention.",
+ "hidden_body_faces": "union the per-garment hidden_faces arrays. NEVER union the per-garment delete_verts vertex masks first: that additionally drops faces straddling the two garments' boundaries which neither garment covers, i.e. it punches holes in visible skin.",
+ "files": {
+  "toigo_fisherman_sweater": {
+   "slot": "top",
+   "file": "toigo_fisherman_sweater.npz",
+   "sha256": "1487ae36f069704b17bcc6b501f3f670dd36e11edf09bae221a7a3da36a87ef1",
+   "garment_verts": 2126,
+   "triangles": 4164,
+   "material_id": 1,
+   "hidden_body_faces": 0,
+   "licence": "CC0 - Creative Commons Zero",
+   "asset_page": "http://www.makehumancommunity.org/node/1187"
+  },
+  "toigo_wool_pants": {
+   "slot": "bottom",
+   "file": "toigo_wool_pants.npz",
+   "sha256": "1bb30a8eb5bf12e6831cb9beb8b096795ac58f91ce65984b5f5e876cffa3a087",
+   "garment_verts": 1372,
+   "triangles": 2674,
+   "material_id": 2,
+   "hidden_body_faces": 0,
+   "licence": "CC0 - Creative Commons Zero",
+   "asset_page": "http://www.makehumancommunity.org/node/1194"
+  }
+ },
+ "outfit_triangles_per_person": 6838
+}

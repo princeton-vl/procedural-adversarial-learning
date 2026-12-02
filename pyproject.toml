@@ -1,0 +1,31 @@
+[project]
+name = "adv-proc"
+version = "0.1.0"
+description = "Procedural Adversarial Learning"
+authors = [
+    { name = "Jack Nugent" },
+]
+requires-python = ">=3.12"
+license = "BSD-3-Clause"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+dependencies = [
+    "numpy>=2.5.3",
+    "torch==2.7.0",
+    "anny==0.6.0",
+    "nvdiffrast @ git+https://github.com/NVlabs/nvdiffrast.git@v0.3.3",
+    "cma>=4.5.0",
+    "botorch==0.18.1",
+    "pymoo==0.6.2",
+    "scipy>=1.18.1",
+    "ninja>=1.13",
+    "setuptools",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.17,<0.10.0"]
+build-backend = "uv_build"
+
+[[tool.uv.dependency-metadata]]
+name = "nvdiffrast"
+version = "0.3.3"
+requires-dist = ["numpy"]
